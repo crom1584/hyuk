@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3425954986932508"
+     crossorigin="anonymous"></script>
+<title>2048 게임 · 트렌로그</title>
+<meta name="description" content="숫자 타일을 합쳐서 2048을 만들어보세요. 로그인 없이 바로 즐길 수 있는 미니 게임입니다." />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link rel="canonical" href="https://trenl.co.kr/game.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="트렌로그" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:title" content="2048 게임 · 트렌로그" />
+<meta property="og:description" content="숫자 타일을 합쳐서 2048을 만들어보세요. 로그인 없이 바로 즐길 수 있는 미니 게임입니다." />
+<meta property="og:url" content="https://trenl.co.kr/game.html" />
+<meta name="twitter:card" content="summary" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<header id="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo"><span class="logo-badge"><svg width="20" height="15" viewBox="0 0 27 20" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M0 1H10"/><path d="M5 1V19"/><path d="M16 19V1H22C24.2 1 26 2.7 26 5.2C26 7.7 24.2 9.5 22 9.5H16"/><path d="M21 9.5L26 19"/></svg></span>트렌로그</a>
+    <nav id="site-nav">
+      <a class="nav-link" href="index.html">홈</a>
+      <a class="nav-link" href="fashion.html">패션</a>
+      <a class="nav-link" href="beauty.html">뷰티</a>
+      <a class="nav-link" href="food.html">푸드</a>
+      <a class="nav-link" href="travel.html">여행</a>
+      <a class="nav-link" href="tech.html">테크</a>
+      <a class="nav-link" href="life.html">라이프</a>
+      <a class="nav-link" href="meme.html">밈·챌린지</a>
+      <a class="nav-link game-link active" href="game.html">🎮 2048</a>
+    </nav>
+    <button id="menu-toggle" aria-label="메뉴">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap" style="max-width:520px;padding-bottom:60px">
+  <div class="hero" style="padding:36px 0 8px">
+    <h1 style="font-size:28px">2048</h1>
+    <p class="sub">방향키(또는 스와이프)로 타일을 합쳐 2048을 만들어보세요</p>
+  </div>
+
+  <div id="game-top">
+    <div id="score-box">
+      <div class="score-tile"><span class="score-label">점수</span><span id="score-val">0</span></div>
+      <div class="score-tile"><span class="score-label">최고점</span><span id="best-val">0</span></div>
+    </div>
+    <button class="btn" id="new-game-btn">새 게임</button>
+  </div>
+
+  <div id="game-board-wrap">
+    <div id="game-board"></div>
+    <div id="game-overlay" class="hidden">
+      <p id="overlay-text">게임 종료</p>
+      <div style="display:flex;gap:8px">
+        <button class="btn" id="overlay-continue-btn" style="display:none;background:var(--text)">계속하기</button>
+        <button class="btn" id="overlay-retry-btn">새 게임</button>
+      </div>
+    </div>
+  </div>
+
+  <p class="sub" style="text-align:center;margin-top:16px;font-size:13px">모바일에서는 보드를 스와이프해서 플레이할 수 있어요</p>
+
+  <div class="ad-slot">광고 영역 (AdSense 승인 후 노출)</div>
+</main>
+
+<footer id="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="about.html">소개</a>
+      <a href="contact.html">문의</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </div>
+    <p class="footer-copy">© 2026 트렌로그. 소개된 정보는 참고용이며 실제와 다를 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/game.js"></script>
+</body>
+</html>
